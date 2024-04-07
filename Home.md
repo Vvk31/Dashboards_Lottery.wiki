@@ -1,0 +1,12 @@
+Welcome to the Dashboards_Lottery wiki!
+![Draw_Dynamics](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/d73de271-df5f-4819-9dd5-e056762bbbe0)
+![Marks](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/7b0de0a0-a5c7-4c04-a16a-f60558b16378)
+![Mechatllion_DB](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/6cc12f6b-d9f2-4aa9-8481-47989e7d5227)
+![Millioners](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/abcc272d-fff4-4322-a857-a21d1a01bcd5)
+![Partner_Info](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/750bf0a3-79cc-4753-82ec-314dbce3106b)
+![Partners_Info](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/43dd88a6-96dc-43b8-b2c1-b3bc7e7d3c5b)
+![Post](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/85f63c1a-872c-4d9b-9db0-9cbeb6be25a9)
+![Product_Analytics](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/a7025a9a-0d4e-471c-a2fc-4626677e3e55)
+![Risks](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/c750851a-e298-4b16-ac71-76aedf650a65)
+![Yandex_Metrics](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/abce9191-0547-43a2-b533-3d1a6ddc7ad8)
+![Clients_Info](https://github.com/Vvk31/Dashboards_Lottery/assets/51716019/3f70a9f2-3dfb-4490-ab51-f74f3d36b5be)
